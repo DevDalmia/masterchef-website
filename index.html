@@ -180,7 +180,36 @@
         .detailed-work-slide {
             min-height: 280px !important;
         }
+    
     }
+
+
+        /* ===== Responsive polish (desktop + mobile) ===== */
+        .join-us { color: #fde2dc; font-weight: 800; font-size: 1.05em; }
+        @media (min-width: 768px) { .join-us { font-size: 1.1em; } }
+
+        @media (max-width: 640px) {
+            /* hero: keep the headline + text inside the photo on small phones */
+            h1.main-text { font-size: 2.5rem !important; line-height: 1.05 !important; padding-top: 12px !important; }
+            #page-home section:first-of-type p { font-size: 14px !important; line-height: 1.35 !important; }
+            #page-home section:first-of-type .join-us { font-size: 15px !important; }
+
+            /* page banner headings were forced to 3rem, which crowded the text under them */
+            h1:not(.main-text) { font-size: 2.25rem !important; line-height: 1.15 !important; }
+            .founders-page-banner h1, .press-page-banner h1, .get-involved-banner h1, .cookout-page-banner h1 { margin-bottom: 0.75rem; }
+
+            /* 7-9px labels are unreadable on phones */
+            [class*="text-[7px]"], [class*="text-[8px]"], [class*="text-[9px]"] { font-size: 10px !important; }
+
+            /* comfortable tap targets */
+            #gallery-filters button, .vision-btn { min-height: 40px; }
+            #gallery-lightbox button { min-width: 40px; min-height: 40px; }
+        }
+
+        @media (max-width: 380px) {
+            h1.main-text { font-size: 2.1rem !important; }
+            h1:not(.main-text) { font-size: 1.9rem !important; }
+        }
     </style>
 </head>
 <body>
@@ -257,8 +286,8 @@
                         <h1 class="main-text text-xl sm:text-4xl md:text-7xl lg:text-8xl font-sans font-black text-[#FDE2DC] leading-tight sm:leading-[0.95] md:leading-[0.9] tracking-tighter lowercase" style="padding-top: 40px;">
                             the childrens <br><span class="text-white">nutrition project</span>
                         </h1>
-                        <p class="text-sm sm:text-lg md:text-2xl lg:text-2  xl text-white font-bold max-w-4xl mx-auto leading-tight tracking-tight">We provide a delicious, nutritious meal with a fruit to 300 children daily. <br>
-                            A meal costs only ₹100. <span class="join-us" style="color: #fde2dc;font-weight: 800 !important;    font-size: 25px !important;">Join us and take action now.</span> </p>
+                        <p class="text-sm sm:text-lg md:text-2xl lg:text-2xl text-white font-bold max-w-4xl mx-auto leading-tight tracking-tight ">We provide a delicious, nutritious meal with a fruit to 300 children daily. <br>
+                            A meal costs only ₹100. <span class="join-us">Join us and take action now.</span> </p>
                     </div>
                 </div>
             </section>
@@ -299,18 +328,18 @@
                     <div class="space-y-3 md:space-y-4">
                         <span class="text-brand-orange font-bold uppercase tracking-widest text-[9px] sm:text-xs block">Good Food For Everyone</span>
                         <h2 class="font-display text-2xl sm:text-3xl md:text-5xl text-brand-charcoal">We feed these children what we would feed our own.</h2>
-                        <p class="text-brand-charcoal/80 text-sm sm:text-base md:text-lg leading-relaxed max-w-3xl mx-auto">  Project is by children for children, led by moms because privilege is not your fault. Wasting it is.
-                            Our vision is to transform the way vulnerable children across india experience their mid-day meals, guided by the timeless ayurvedic belief that what we eat shapes who we become.
-                        </p>
+                        
                     </div>
                     <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6 text-left">
-                        <div class="bg-white rounded-2xl p-5 border border-brand-border"><h3 class="font-display text-lg md:text-xl mb-1">Fights undernutrition</h3><p class="text-xs md:text-sm text-brand-charcoal/70">Every meal is macro-balanced: one carbohydrate (rice or roti) and one green vegetable.</p></div>
-                        <div class="bg-white rounded-2xl p-5 border border-brand-border"><h3 class="font-display text-lg md:text-xl mb-1">Fruit, every day</h3><p class="text-xs md:text-sm text-brand-charcoal/70">8,000 fruits served daily. These children get no fruit or green vegetables otherwise.</p></div>
+                        <div class="bg-white rounded-2xl p-5 border border-brand-border"><h3 class="font-display text-lg md:text-xl mb-1">Fighting Paediatric undernutrition</h3><p class="text-xs md:text-sm text-brand-charcoal/70">Every meal is macro-balanced: one carbohydrate (rice or roti), one protein item, one fruit and one green vegetable.</p></div>
+                        <div class="bg-white rounded-2xl p-5 border border-brand-border"><h3 class="font-display text-lg md:text-xl mb-1">Fruit, every month</h3><p class="text-xs md:text-sm text-brand-charcoal/70">8,000 fruits served monthly. These children get no fruit or green vegetables otherwise.</p></div>
                         <div class="bg-white rounded-2xl p-5 border border-brand-border"><h3 class="font-display text-lg md:text-xl mb-1">100% volunteer</h3><p class="text-xs md:text-sm text-brand-charcoal/70">Every penny goes directly to the child's meal.</p></div>
                         <div class="bg-white rounded-2xl p-5 border border-brand-border"><h3 class="font-display text-lg md:text-xl mb-1">Eco-friendly</h3><p class="text-xs md:text-sm text-brand-charcoal/70">No plastic, no wastage.</p></div>
                     </div>
-                    <blockquote class="font-display text-xl sm:text-2xl md:text-3xl text-brand-charcoal italic max-w-3xl mx-auto">"Our vision is to change the way vulnerable children in India eat their mid-day meals." <span class="block text-xs md:text-sm not-italic font-sans text-brand-charcoal/60 mt-2">Ayurvedic maxim. Because we are what we eat.</span></blockquote>
-                    <p class="text-brand-charcoal/80 text-sm md:text-lg max-w-3xl mx-auto">India's hunger and child undernutrition problem is huge, and you can help simply by supporting masterchef4many. <a href="https://www.globalhungerindex.org/india.html" target="_blank" rel="noopener" class="text-brand-orange font-bold underline">See India's Global Hunger Index data</a>.</p>
+                    <!-- <blockquote class="font-display text-xl sm:text-2xl md:text-3xl text-brand-charcoal italic max-w-3xl mx-auto">"Our vision is to change the way vulnerable children in India eat their mid-day meals." <span class="block text-xs md:text-sm not-italic font-sans text-brand-charcoal/60 mt-2">Ayurvedic maxim. Because we are what we eat.</span></blockquote> -->
+                    <p class="text-brand-charcoal/80 text-sm sm:text-base md:text-lg leading-relaxed max-w-3xl mx-auto">  Our vision is to change the way children in India eat their mid-day meal.
+                        </p>
+                    <p class="text-brand-charcoal/80 text-sm md:text-lg max-w-3xl mx-auto">Food justice for all and reducing food inequalities is our mission. India's hunger and child undernutrition problem is huge, and you can help simply by supporting masterchef4many.<a href="https://www.globalhungerindex.org/india.html" target="_blank" rel="noopener" class="text-brand-orange font-bold underline">See India's Global Hunger Index data</a>.</p>
                     
                 </div>
             </section>
@@ -347,14 +376,14 @@
 
               <section class="py-12 sm:py-16 md:py-24 bg-brand-orange-light border-b border-brand-border">
                 <div class="max-w-5xl mx-auto px-4 sm:px-6 text-center space-y-8 md:space-y-12">
-                   
-                    <p class="text-brand-charcoal/80 text-sm sm:text-base md:text-lg leading-relaxed max-w-3xl mx-auto">masterchef4many was started by Dev and Miraya with their parents in 2018.</p>
+                   <span class="text-brand-orange font-bold uppercase tracking-widest text-[9px] sm:text-xs block">Legacy Section  </span>
+                    <p class="text-brand-charcoal/80 text-sm sm:text-base md:text-lg leading-relaxed max-w-3xl mx-auto">The Children's Nutrition Project was started by Dev and Miraya with their parents.</p>
                     <div class="bg-white rounded-3xl p-6 md:p-10 border border-brand-border">
                         
                         <h3 class="font-display text-xl md:text-3xl leading-snug">"M4M is more than a project; it's our family's promise to share the joy of good food with every children in world."</h3>
                         <p class="text-brand-charcoal/60 text-sm mt-3">– The Dalmia Family</p>
                     </div>
-                    <p class="text-brand-charcoal/70 text-sm md:text-base">The Dalmia Family Foundation: legacy, trust and goodwill. 8 years old and here to stay. Run with community love, <em>Vasudhaiva Kutumbakam</em>: our donors, volunteers and kitchen teams are one big family. We need your help to adopt thousands more children.</p>
+                    <p class="text-brand-charcoal/70 text-sm md:text-base">The Sharda Devi Dalmia Foundation symbolizes trust, legacy and goodwill. Masterchef4many is more than eight years old and here to stay. We run it with the love of our entire community - our donors, kitchen teams, ground volunteers and admin staff are one big family, what we call Vasudhaiva Kutumbakam. We seek your help to adopt more children under the Children’s Nutrition Project</p>
                 </div>
             </section>
 
@@ -374,7 +403,7 @@
                     <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 md:gap-12">
                         <div class="reveal group cursor-pointer space-y-4" onclick="goToProjects()">
                             <div class="aspect-[4/5] rounded-xl sm:rounded-2xl md:rounded-[2.5rem] overflow-hidden shadow-lg group-hover:shadow-2xl transition-all relative">
-                                <img src="https://static.wixstatic.com/media/6c293b_9b4bfa6570754c12ae7cc700d3061642~mv2.jpg/v1/fill/w_700,h_875,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/6c293b_9b4bfa6570754c12ae7cc700d3061642~mv2.jpg" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" loading="lazy" decoding="async">
+                                <img src="https://cdn.shopify.com/s/files/1/0744/8071/4044/files/3_07b47817-da0b-4e8d-b842-5a52cb3b5eb6.jpg?v=1786599487" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" loading="lazy" decoding="async">
                                 <div class="absolute inset-0 bg-gradient-to-t from-brand-charcoal/80 via-transparent to-transparent flex flex-col justify-end p-4 sm:p-6 md:p-8 opacity-0 group-hover:opacity-100 transition-opacity">
                                     <span class="text-white/60 font-bold uppercase tracking-widest text-[8px] sm:text-[9px] mb-1 md:mb-2">Ongoing</span>
                                     <h3 class="text-sm sm:text-base md:text-xl font-display text-white">Children Nutrition Project (CNP)</h3>
@@ -402,7 +431,7 @@
                         </div>
                         <div class="reveal group cursor-pointer space-y-4" onclick="goToProjects()">
                             <div class="aspect-[4/5] rounded-xl sm:rounded-2xl md:rounded-[2.5rem] overflow-hidden shadow-lg group-hover:shadow-2xl transition-all relative">
-                                <img src="https://static.wixstatic.com/media/6c293b_ac09700dba434696b355a357a5a38101~mv2.jpg/v1/fill/w_700,h_875,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/6c293b_ac09700dba434696b355a357a5a38101~mv2.jpg" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" loading="lazy" decoding="async">
+                                <img src="https://cdn.shopify.com/s/files/1/0744/8071/4044/files/IMG-20190515-WA0102_1.jpg?v=1796275261" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" loading="lazy" decoding="async">
                                 <div class="absolute inset-0 bg-gradient-to-t from-brand-charcoal/80 via-transparent to-transparent flex flex-col justify-end p-4 sm:p-6 md:p-8 opacity-0 group-hover:opacity-100 transition-opacity">
                                     <span class="text-white/60 font-bold uppercase tracking-widest text-[8px] sm:text-[9px] mb-1 md:mb-2">Where it began</span>
                                     <h3 class="text-sm sm:text-base md:text-xl font-display text-white">Restaurant Drive</h3>
